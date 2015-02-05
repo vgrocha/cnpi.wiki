@@ -57,3 +57,26 @@ Ou **Limitada**:
 * a sociedade pode continuar, caso um sócio saia da sociedade
 
 ### 3) Sociedade por ações
+Possuem estrutura mais complexa, geralmente com acionistas (proprietários), diretores e executivos (alta administração):
+
+* facilidade de transferência
+* duração ilimitada
+* responsabilidade limitada ao montante aplicado nas ações da empresa
+
+O objetivo desta estrutura é de aumentar a riqueza dos acionistas, refletido no preço das ações. Porém existe o [Custo de Agência](http://pt.wikipedia.org/wiki/Custo_de_ag%C3%AAncia): um conflito de interesse entre os *agents* contratados (administradores) e os *principals* (acionistas/donos), que procuram agir em seu próprio interesse. Estes interesses pode não estar alinhados, implicando em perdas residuais para os acionistas.
+
+Os objetivos dos administradores são 1) garantir a sobrevivência da organização 2) independência e autossuficiência. Ou seja, maximizar a riqueza da empresa - controlada pela administração - e não a do acionista.
+
+## Mercados Financeiros
+Tipos de mercados em relação ao prazo: 
+
+* **Mercados Monetários**: títulos de dívida de curto prazo
+* **Mercados de Capitais**: títulos de dívidas de longo prazo e/ou ações 
+
+e em relação a sua origem
+
+* **Mercados Primários**: é a emissão inicial dos títulos, realizados pelos governos ou empresas. São chamados de ofertas públicas ou colocações fechadas.
+* **Mercados Secundários**: e o mercado após a venda original, são negociados nos pregões ou balcões
+
+Caso a empresa deseja que suas ações sejam negociadas, devem fazer um pedido de registro. O registro implica que a empresa divulgue todas informações relevantes.
+
