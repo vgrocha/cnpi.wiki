@@ -1,5 +1,6 @@
-# Introdução
-Estrutura do balanço:
+# Demonstrações Financeiras e Fluxo de Caixa
+## Balanço Patrimonial
+Explicita o que a empresa possui (ativos) e como é financiada (passivos + patrimônio líquido). 
 
 Ativos |
 ---|
@@ -13,11 +14,21 @@ PASSIVOS CIRCULANTES |
 PASSIVO NÃO CIRCULANTES (dívidas longo prazo) |
 PATRIMÔNIO LÍQUIDO |
 
-Sendo o 
+O Balanço 
+
+```
+Ativos = Passivos + Patrimônio Líquido
+```
+
+sempre deve fechar. Nesta estrutura temos o
 
 ```
 Capital de Giro líquido  = ATIVOS CIRCULANTES - PASSIVOS CIRCULANTES
 ```
+
+O administrador financeiro deve analisar o balanço levando em conta os três aspectos:
+
+1. **Liquidez Contábil**
 
 ## Finanças Corporativas consiste no estudo do(a)
 1. **Orçamento de Capital**: onde os recursos de longo prazo da empresa devem ser investidos
