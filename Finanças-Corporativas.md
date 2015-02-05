@@ -20,7 +20,7 @@ Capital de Giro líquido  = ATIVOS CIRCULANTES - PASSIVOS CIRCULANTES
 ```
 
 # Finanças Corporativas consiste no estudo do(a)
-1. Orçamento de Capital: onde os recursos de longo prazo da empresa devem ser investidos
-2. Estrutura de Capital: origem dos recursos para os dispêndios de capital - (proporções de capital de terçeiros, capital próprio, financiamentos de curto ou longo prazo)
-3. Capital de Giro: gestão dos fluxos de caixa operacionais (a gestão da entrada e saída de capitais garantindo a solvência)
+1. **Orçamento de Capital**: onde os recursos de longo prazo da empresa devem ser investidos
+2. **Estrutura de Capital**: origem dos recursos para os dispêndios de capital - (proporções de capital de terçeiros, capital próprio, financiamentos de curto ou longo prazo)
+3. **Capital de Giro**: gestão dos fluxos de caixa operacionais (a gestão da entrada e saída de capitais garantindo a solvência)
 
